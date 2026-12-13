@@ -1,0 +1,29 @@
+{
+  "name": "dsh-taiji-spinner",
+  "version": "2.3.0",
+  "type": "module",
+  "description": "Replaces DeepSeek Harness ongoing spinners with a rotating taiji (yin-yang) disc.",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
