@@ -7,10 +7,10 @@ The figure is drawn as a CSS mask over `currentColor`, so it inherits the active
 ## Install
 
 ```sh
-dsh plugin --profile web add github:OWNER/dsh-taiji-spinner
+dsh plugin --profile web add github:fathe2012/dsh-taiji-spinner
 ```
 
-Replace `OWNER` with the GitHub account hosting this repository.
+Replace `fathe2012` with the GitHub account hosting this repository.
 
 ## What it changes
 
